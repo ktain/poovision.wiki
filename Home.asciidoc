@@ -1,9 +1,9 @@
-Welcome to the Poo Vision wiki!
+# Welcome to the Poo Vision wiki!
 
-Project Overview
+## Project Overview
 The Brilliant Pad is a device that has the purpose of being an automated potty for dogs. Our class project for CSE 145 at UCSD is to improve the Brilliant Pad device by adding a vision system through extra components such as a camera to increase its ability to detect a dog on the pad and to allow the pad to determine how soiled it is ie. 10%, 20% soiled. With this vision system, the Brilliant Pad will be able to automatically advance a soiled pad given a threshold of soiledness.
 
-Project Approach
+## Project Approach
 We are using a Raspberry Pi Zero and a Pi Zero Camera to detect waste on the BrilliantPad. Using a widely available computer vision library, OpenCV, we aim to use the image output of our Camera module to distinguish between a clean pad and a dirty pad, and to detect when a dog is present on the pad. The overall goal is to integrate our system with the Brilliant Pad’s current control module and design.
 
 
